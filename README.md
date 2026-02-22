@@ -55,9 +55,6 @@ Hi, I'm Jalaj Kumar Prajapati — a full-stack developer specializing in React, 
 </div>
 
 ### My GitHub Stats
-
-<a href="http://www.github.com/Divyansh-Jitpure"><img src="https://github-readme-stats.vercel.app/api?username=Divyansh-Jitpure&show_icons=true&hide=contribs&count_private=true&title_color=14b8a6&text_color=0891b2&icon_color=64748b&bg_color=22272e&hide_border=true&show_icons=true" alt="Divyansh-Jitpure's GitHub stats" /></a>
-
 <a href="http://www.github.com/JalajKumarPrajapati"><img src="https://github-readme-streak-stats.herokuapp.com/?user=JalajKumarPrajapati&stroke=0891b2&background=22272e&ring=14b8a6&fire=14b8a6&currStreakNum=0891b2&currStreakLabel=14b8a6&sideNums=0891b2&sideLabels=0891b2&dates=0891b2&hide_border=true" /></a>
 
-<a href="https://github.com/JalajKumarPrajapati" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JalajKumarPrajapati&langs_count=10&title_color=14b8a6&text_color=0891b2&icon_color=64748b&bg_color=22272e&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+
